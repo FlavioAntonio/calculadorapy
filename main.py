@@ -5,9 +5,11 @@ from display import Display
 from info import Info
 import sys
 from window import MainWindow
+from style import setupTheme
 # Press the green button in the gutter to run the script.
 if __name__ == '__main__':
     app = QApplication(sys.argv)
+    setupTheme(app)
     window = MainWindow()
    
     # defini o icone de programa
