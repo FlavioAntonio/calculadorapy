@@ -18,6 +18,6 @@ class MainWindow(QMainWindow):
         self.adjustSize()
         self.setFixedSize(self.width(), self.height())
 
-    def addToVLayout(self, widget):
+    def addWidgetToVLayout(self, widget):
         self.v_layout.addWidget(widget)
         
