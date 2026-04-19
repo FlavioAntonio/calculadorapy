@@ -31,6 +31,7 @@ class ButtonsGrid(QGridLayout):
         
         
     def _makeGrid(self):
-        for row in enumerate(self._gridMask):
-            for button_text in row:
-                print(button_text)
+        for i, row in enumerate(self._gridMask):
+            for j, buttonText in enumerate(row):
+                button = Button(buttonText)
+                self.addWidget(button,  i, j)

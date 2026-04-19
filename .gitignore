@@ -81,8 +81,8 @@ profile_default/
 ipython_config.py
 
 # environments
-.env
-.venv
+.env/
+.venv/
 env/
 venv/
 ENV/
